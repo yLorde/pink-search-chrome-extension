@@ -1,0 +1,20 @@
+{
+    "manifest_version": 3,
+    "name": "Pink Search",
+    "version": "1.0.0",
+    "description": "Adiciona tema personalizados.",
+    "permissions": [
+        "tabs"
+    ],
+    "host_permissions": [
+        "http://*/*",
+        "https://*/*"
+    ],
+    "chrome_url_overrides": {
+        "newtab": "pink-search/index.html"
+    },
+    "icons": {
+        "64": "icons/bunny.png",
+        "128": "icons/bunny.png"
+    }
+}
